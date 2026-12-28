@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessibility</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { position: static; }
+:focus { outline: 3px solid orange; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<nav aria-label="Main menu"><a href="#">Home</a> <a href="#">Contact</a></nav>
+<main id="main">
+  <h1>Accessible Web Page</h1>
+  <img src="https://static.vecteezy.com/system/resources/previews/020/809/164/large_2x/a-group-of-students-or-university-students-enjoy-studying-in-the-college-library-free-photo.jpg" alt="Students studying in a library" width="300">
+  <form>
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+    <button type="submit" aria-label="Submit your name">Submit</button>
+  </form>
+</main>
+</body>
+</html>

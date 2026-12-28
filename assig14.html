@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nested and Responsive Tables</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #333; padding: 8px; text-align: center; }
+th { background: #ddd; }
+.wrap { overflow-x: auto; }
+.wrap > table { min-width: 500px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <table>
+    <caption>Student Record</caption>
+    <tr><th>Name</th><th>Course</th><th>Marks</th></tr>
+    <tr>
+      <td>Asha</td><td>B.Tech</td>
+      <td>
+        <table>
+          <tr><th>Maths</th><th>C++</th></tr>
+          <tr><td>85</td><td>90</td></tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</div>
+</body>
+</html>

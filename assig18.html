@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Admission Page</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+body { max-width: 500px; margin: auto; padding: 15px; }
+header, footer { text-align: center; }
+label { display: block; margin: 10px 0; }
+input:not([type=radio]):not([type=checkbox]), select, textarea { width: 100%; box-sizing: border-box; padding: 6px; }
+:focus { outline: 3px solid orange; }
+</style>
+</head>
+<body>
+<header><h1>Student Admission Form</h1></header>
+<main>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Personal Details</legend>
+      <label>Full Name <input type="text" name="name" required></label>
+      <label>Email <input type="email" name="email" required></label>
+      <label>Mobile (10 digits) <input type="tel" name="mobile" pattern="[0-9]{10}" required></label>
+      <label>Date of Birth <input type="date" name="dob" required></label>
+    </fieldset>
+    <fieldset>
+      <legend>Gender</legend>
+      <label><input type="radio" name="gender" value="male" required> Male</label>
+      <label><input type="radio" name="gender" value="female"> Female</label>
+      <label><input type="radio" name="gender" value="other"> Other</label>
+    </fieldset>
+    <fieldset>
+      <legend>Course Details</legend>
+      <label>Course
+        <select name="course" required>
+          <option value="">Select course</option><option>B.Tech</option><option>BCA</option><option>MCA</option>
+        </select>
+      </label>
+      <label>Address <textarea name="address" rows="3" required></textarea></label>
+      <label><input type="checkbox" name="agree" required> I confirm the details are correct</label>
+    </fieldset>
+    <button type="submit">Apply</button>
+    <button type="reset">Reset</button>
+  </form>
+</main>
+<footer><p>&copy; 2026 Sample College</p></footer>
+</body>
+</html>

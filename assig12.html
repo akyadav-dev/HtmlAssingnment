@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Table with Headers, Caption and Footer</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #333; padding: 8px; text-align: center; }
+th { background: #ddd; }
+</style>
+</head>
+<body>
+<table>
+  <caption>Student Marks</caption>
+  <thead><tr><th scope="col">Name</th><th scope="col">Maths</th><th scope="col">Science</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Asha</th><td>85</td><td>90</td></tr>
+    <tr><th scope="row">Rohit</th><td>75</td><td>80</td></tr>
+  </tbody>
+  <tfoot><tr><th scope="row">Average</th><td>80</td><td>85</td></tr></tfoot>
+</table>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Input Elements, Label and Fieldset</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+label { display: block; margin: 8px 0; }
+</style>
+</head>
+<body>
+<form>
+  <fieldset>
+    <legend>Personal Details</legend>
+    <label>Name: <input type="text" name="name"></label>
+    <label>Email: <input type="email" name="email"></label>
+    <label>Password: <input type="password" name="password"></label>
+    <label>Date of Birth: <input type="date" name="dob"></label>
+    <label>Age: <input type="number" name="age"></label>
+    <label>Photo: <input type="file" name="photo"></label>
+  </fieldset>
+  <fieldset>
+    <legend>Preferences</legend>
+    <label><input type="radio" name="mode" value="online"> Online</label>
+    <label><input type="radio" name="mode" value="offline"> Offline</label>
+    <label><input type="checkbox" name="hostel"> Need hostel</label>
+  </fieldset>
+</form>
+</body>
+</html>

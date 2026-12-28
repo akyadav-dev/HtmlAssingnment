@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Select, Textarea and Buttons</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+
+</style>
+</head>
+<body>
+<form>
+  <label for="course">Course:</label>
+  <select id="course" name="course">
+    <optgroup label="Undergraduate"><option>B.Tech</option><option>BCA</option></optgroup>
+    <optgroup label="Postgraduate"><option>MCA</option><option>MBA</option></optgroup>
+  </select><br><br>
+  <label for="msg">Message:</label><br>
+  <textarea id="msg" name="msg" rows="4" cols="30"></textarea><br><br>
+  <button type="submit">Submit</button>
+  <button type="reset">Reset</button>
+  <button type="button" onclick="alert('Hello!')">Click Me</button>
+</form>
+</body>
+</html>
